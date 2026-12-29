@@ -8,6 +8,17 @@
 
 I'm a Test Automation Engineer at **IBM**, with domain experience in billing systems and data processing pipelines. I work with Playwright, Robot Framework, Jenkins and CI/CD, and use GitHub Copilot to speed up test development.
 
+## 🤖 Me, as a Test Case
+
+```robotframework
+*** Test Cases ***
+Release Should Be Reliable
+    Given A New Change
+    When Goks Tests It
+    Then Defects Show Up Early
+    And Regression Stays Green
+```
+
 ## 👨‍💻 About Me
 
 - 🔭 Building test automation with Playwright and Robot Framework
@@ -38,6 +49,26 @@ I'm a Test Automation Engineer at **IBM**, with domain experience in billing sys
 ![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
 ![Hive](https://img.shields.io/badge/Apache_Hive-FDEE21?style=for-the-badge&logo=apachehive&logoColor=black)
 ![AWS](https://img.shields.io/badge/AWS_EC2_%7C_Redshift-232F3E?style=for-the-badge)
+
+## 🧪 Quality Engineering Expertise
+
+- ✅ **Functional and regression:** new changes work, old features still do
+- 🔗 **End-to-end:** flows across systems and teams
+- 🖥️ **UI automation:** Playwright and Robot Framework
+- 💳 **Billing validation:** scenarios and downstream charges
+- 🗄️ **Data pipelines:** processing across systems
+- 🐞 **Defects:** report, follow up and retest
+
+## 🔄 How I Test
+
+```mermaid
+flowchart TD
+    A[Understand requirement] --> B[Design test cases]
+    B --> C[Automate]
+    C --> D[Run in CI/CD]
+    D --> E[Report defects]
+    E --> F[Retest and regression]
+```
 
 ## 🚀 Featured Projects
 
