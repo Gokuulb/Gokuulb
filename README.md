@@ -1,6 +1,3 @@
-Here is everything combined from start to finish in one single file (`SKILLS.md` or `README.md`)—ready to copy and paste:
-
-```markdown
 ![header](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=190&section=header&text=Goks&fontSize=62&fontColor=ffffff&desc=Full%20Stack%20Test%20Automation%20Engineer&descAlignY=72&descSize=18)
 
 <p align="center">
