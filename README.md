@@ -1,3 +1,6 @@
+Here is everything combined from start to finish in one single file (`SKILLS.md` or `README.md`)—ready to copy and paste:
+
+```markdown
 ![header](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=190&section=header&text=Goks&fontSize=62&fontColor=ffffff&desc=Full%20Stack%20Test%20Automation%20Engineer&descAlignY=72&descSize=18)
 
 <p align="center">
@@ -30,34 +33,42 @@ Release Should Be Reliable
 
 ```
 
+---
+
 ## 👨‍💻 About Me
 
-I'm a **Test Automation Engineer at IBM** specializing in billing systems and data processing pipelines. I build reliable, CI/CD-integrated automated tests using Playwright, Robot Framework, and Jenkins—and leverage AI-assisted workflows (GitHub Copilot, Claude) to accelerate test design and coverage.
+I'm a **Test Automation Engineer at IBM**, with domain experience in billing systems and data processing pipelines. I turn repetitive checks into reliable automated tests that run on every change using Playwright, Robot Framework, Jenkins, and CI/CD—and use AI-assisted workflows (GitHub Copilot, Claude) to speed up test development and coverage.
 
 | Focus Area | Details |
 | --- | --- |
 | 🔭 **Currently Building** | Scalable UI & API test suites with Playwright and TypeScript |
-| 🤖 **AI-Assisted QA** | Using GitHub Copilot & LLMs to speed up test creation and maintenance |
+| 🤖 **AI-Assisted QA** | Using GitHub Copilot & LLMs to accelerate test creation and maintenance |
 | 🧾 **Domain Expertise** | Billing validation systems and large-scale data pipelines |
-| 📍 **Location** | Bengaluru, India |
 | 🤝 **Collaboration** | Cross-team E2E test coordination & defect triage |
+| 📍 **Location** | Bengaluru, India |
 
 ---
 
 ## 🛠️ Technical Skills
 
-| Category | Tools & Technologies |
-| --- | --- |
-| **🎭 Test Automation** |   |
-| **⚙️ CI/CD & DevTools** |     |
-| **💻 Languages** |     |
-| **📊 Data & Cloud** |    |
+### 🎭 Test Automation
 
-* ✅ **Functional & regression:** new changes work, existing features stay intact
+### ⚙️ CI/CD and Tools
+
+### 💻 Languages
+
+### 📊 Data and Cloud
+
+---
+
+## 🧪 Quality Engineering Expertise
+
+* ✅ **Functional & regression:** new changes work, old features still do
 * 🔗 **End-to-end:** flows validated across systems and teams
-* 🖥️ **UI automation:** Playwright and Robot Framework
+* 🖥️ **UI & API automation:** Playwright and Robot Framework
+* 🤖 **AI-assisted testing:** leveraging GitHub Copilot and LLMs to speed up test design
 * 💳 **Billing validation:** complex scenarios and downstream charges
-* 🗄️ **Data pipelines:** processing validation across Spark, Hive, and Redshift
+* 🗄️ **Data pipelines:** processing validation across Apache Spark, Hive, and AWS Redshift
 * 🐞 **Defect lifecycle:** report, root-cause follow-up, and retest
 
 ---
@@ -66,11 +77,11 @@ I'm a **Test Automation Engineer at IBM** specializing in billing systems and da
 
 ```mermaid
 flowchart LR
-    A[Requirement] --> B[Test Design]
+    A[Understand requirement] --> B[Design test cases]
     B --> C[Automate]
-    C --> D[CI/CD Run]
-    D --> E[Defect Triage]
-    E --> F[Retest & Green]
+    C --> D[Run in CI/CD]
+    D --> E[Report defects]
+    E --> F[Retest and regression]
     style A fill:#0f2027,stroke:#2c5364,color:#fff
     style D fill:#203a43,stroke:#2c5364,color:#fff
     style F fill:#2c5364,stroke:#0f2027,color:#fff
@@ -81,17 +92,32 @@ flowchart LR
 
 ## 🚀 Featured Projects
 
+| Project | Description | Stack | CI Status |
+| --- | --- | --- | --- |
+| **[Playwright SauceDemo Framework](https://github.com/Gokuulb/playwright-saucedemo-framework)** | UI automation for a demo online shop using Page Object Model, login & cart tests, plus screenshots and traces on failure. | Playwright, TypeScript, GitHub Actions, Jenkinsfile |  |
+| **[Playwright API Tests](https://github.com/Gokuulb/playwright-api-tests)** | REST API automation against a public practice API covering create and read-back checks, status code, and response validation. | Playwright, TypeScript, GitHub Actions |  |
+| **[Robot Framework UI Tests](https://github.com/Gokuulb/robot-framework-ui-tests)** | Keyword-driven browser tests featuring reusable keywords, valid login checks, and locked-out login scenarios. | Robot Framework, SeleniumLibrary, GitHub Actions |  |
+
 ---
 
 ## 📊 GitHub Activity
 
 ---
 
-## 🏆 Certifications & Education
+## 🏆 Certifications
 
 * **Claude Certified Developer – Foundations (CCDV-F)**
 * **ISTQB Certified Tester – Foundation Level**
-* **B.Tech, Electronics and Instrumentation** — SASTRA University
+
+---
+
+## 🎓 Education
+
+**B.Tech, Electronics and Instrumentation** — SASTRA University
+
+---
+
+## 🌐 Let's Connect
 
 ---
 
