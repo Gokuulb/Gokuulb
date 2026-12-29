@@ -114,10 +114,6 @@ flowchart LR
 
 ---
 
-## 🌐 Let's Connect
-
----
-
 ## 💡 My Philosophy
 
 > *"A good test tells you what broke before your customer does."*
