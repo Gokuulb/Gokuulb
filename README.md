@@ -91,9 +91,9 @@ flowchart LR
 
 | Project | Description | Stack | CI Status |
 | --- | --- | --- | --- |
-| **[Playwright SauceDemo Framework](https://github.com/Gokuulb/playwright-saucedemo-framework)** | UI automation for a demo online shop using Page Object Model, login & cart tests, plus screenshots and traces on failure. | Playwright, TypeScript, GitHub Actions, Jenkinsfile |  |
-| **[Playwright API Tests](https://github.com/Gokuulb/playwright-api-tests)** | REST API automation against a public practice API covering create and read-back checks, status code, and response validation. | Playwright, TypeScript, GitHub Actions |  |
-| **[Robot Framework UI Tests](https://github.com/Gokuulb/robot-framework-ui-tests)** | Keyword-driven browser tests featuring reusable keywords, valid login checks, and locked-out login scenarios. | Robot Framework, SeleniumLibrary, GitHub Actions |  |
+| **[Playwright SauceDemo Framework](https://github.com/Gokuulb/playwright-saucedemo-framework)** | UI automation for a demo online shop using Page Object Model, login & cart tests, plus screenshots and traces on failure. | Playwright, TypeScript, GitHub Actions, Jenkinsfile | PASS |
+| **[Playwright API Tests](https://github.com/Gokuulb/playwright-api-tests)** | REST API automation against a public practice API covering create and read-back checks, status code, and response validation. | Playwright, TypeScript, GitHub Actions | PASS |
+| **[Robot Framework UI Tests](https://github.com/Gokuulb/robot-framework-ui-tests)** | Keyword-driven browser tests featuring reusable keywords, valid login checks, and locked-out login scenarios. | Robot Framework, SeleniumLibrary, GitHub Actions | PASS |
 
 ---
 
