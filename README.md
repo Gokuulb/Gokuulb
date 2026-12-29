@@ -1,6 +1,3 @@
-Here is your complete, consolidated `README.md` in one block—ready to copy and paste directly into GitHub:
-
-```markdown
 ![header](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=190&section=header&text=Goks&fontSize=62&fontColor=ffffff&desc=Full%20Stack%20Test%20Automation%20Engineer&descAlignY=72&descSize=18)
 
 <p align="center">
@@ -102,8 +99,3 @@ flowchart LR
 
 > *"A good test tells you what broke before your customer does."*
 
-```
-
-*Note: If you don't add the `.github/workflows/snake.yml` file mentioned earlier, just remove the `<picture>...</picture>` block right under the GitHub stats cards so it doesn't show a broken image.*
-
-```
